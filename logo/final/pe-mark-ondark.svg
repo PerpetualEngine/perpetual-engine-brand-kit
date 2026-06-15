@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Perpetual Engine mark on dark">
+  <circle cx="100" cy="100" r="62" fill="none" stroke="#2f6322" stroke-width="3"/>
+  <g stroke="#1f4a16" stroke-width="2.4">
+    <line x1="100" y1="100" x2="162" y2="100"/>
+    <line x1="100" y1="100" x2="131" y2="46.3"/>
+    <line x1="100" y1="100" x2="69" y2="46.3"/>
+    <line x1="100" y1="100" x2="38" y2="100"/>
+    <line x1="100" y1="100" x2="69" y2="153.7"/>
+    <line x1="100" y1="100" x2="131" y2="153.7"/>
+  </g>
+  <g fill="#9fd16a">
+    <circle cx="162" cy="100" r="7.5"/>
+    <circle cx="131" cy="46.3" r="7.5"/>
+    <circle cx="69" cy="46.3" r="7.5"/>
+    <circle cx="38" cy="100" r="7.5"/>
+    <circle cx="69" cy="153.7" r="7.5"/>
+    <circle cx="131" cy="153.7" r="7.5"/>
+  </g>
+  <circle cx="100" cy="100" r="15" fill="#c9f57e"/>
+</svg>
